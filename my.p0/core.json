@@ -1,0 +1,7 @@
+{
+  "id": "my.p0",
+  "name": "Combinational Single-Cycle RV32I",
+  "isa": "rv32i",
+  "retire_width": 1,
+  "suites": ["rv32i", "benchmarks"]
+}

@@ -1,1 +1,6 @@
 *.vscode
+build/
+*.vcd
+*.fst
+__pycache__/
+*.pyc
